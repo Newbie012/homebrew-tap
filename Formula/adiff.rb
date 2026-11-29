@@ -1,9 +1,9 @@
 class Adiff < Formula
   desc "Review agent work in a git worktree and hand the comments back to the agent"
   homepage "https://github.com/Newbie012/agent-diff"
-  url "https://github.com/Newbie012/agent-diff/releases/download/v0.1.0-alpha.208/adiff-darwin-arm64.tar.gz"
-  version "0.1.0-alpha.208"
-  sha256 "2c6898d9c43a8a88f82ab40a651ba4db56dc86f4d0cea70dc7128b919fa40d41"
+  url "https://github.com/Newbie012/agent-diff/releases/download/v0.1.0-alpha.209/adiff-darwin-arm64.tar.gz"
+  version "0.1.0-alpha.209"
+  sha256 "1483241ae587e4cdebd97320b74e2afbcee515623f8116d301acf36879c9bfc8"
   license "MIT"
 
   depends_on arch: :arm64
