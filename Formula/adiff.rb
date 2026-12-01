@@ -1,9 +1,9 @@
 class Adiff < Formula
   desc "Review agent work in a git worktree and hand the comments back to the agent"
   homepage "https://github.com/Newbie012/agent-diff"
-  url "https://github.com/Newbie012/agent-diff/releases/download/v0.1.0-alpha.228/adiff-darwin-arm64.tar.gz"
-  version "0.1.0-alpha.228"
-  sha256 "2a0d15a8a7315fc15bea9101fc37e02f7e393ffa70a202e87d9908b530bdc336"
+  url "https://github.com/Newbie012/agent-diff/releases/download/v0.1.0-alpha.229/adiff-darwin-arm64.tar.gz"
+  version "0.1.0-alpha.229"
+  sha256 "55d180f1d2b673673f0c6d3f6c166b9ee814c7fa1550d8dcdb3d927dd901b89f"
   license "MIT"
 
   depends_on arch: :arm64
@@ -11,8 +11,8 @@ class Adiff < Formula
   depends_on "node"
 
   resource "page" do
-    url "https://github.com/Newbie012/agent-diff/releases/download/v0.1.0-alpha.228/adiff-page.tar.gz"
-    sha256 "c6cc6470b724e25381b66320590044af8db7df45cb468101b2cddbf9adc9d2fa"
+    url "https://github.com/Newbie012/agent-diff/releases/download/v0.1.0-alpha.229/adiff-page.tar.gz"
+    sha256 "ed12ca110a75f4fa6176b2fec31f52b1911dc06682181139271496070f4e7339"
   end
 
   def install
